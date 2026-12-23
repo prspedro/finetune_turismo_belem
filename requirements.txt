@@ -1,0 +1,23 @@
+google-genai
+faiss-cpu
+sentence-transformers
+langchain-text-splitters
+numpy
+scikit-learn
+tqdm
+requests
+beautifulsoup4
+mwclient
+mwparserfromhell
+selenium
+webdriver-manager
+PyPDF2
+pdfplumber
+# treino
+transformers>=4.40
+datasets
+accelerate
+peft
+bitsandbytes
+sentencepiece
+torch

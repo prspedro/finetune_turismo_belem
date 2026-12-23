@@ -1,0 +1,8 @@
+{
+  "exemplo": {
+    "topic_name": "Nome do tópico",
+    "urls": [
+      "https://exemplo.com/pagina"
+    ]
+  }
+}

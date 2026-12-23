@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+desktop.ini
+.env
+dados/*/*
+!dados/*/README.md
+pipeline/generated_ina_chunks/
+pipeline/dataset_belem_no_rag/
+*.partial.json
+pipeline/topic_urls_refinada.json
+pipeline/restaurantes.json
+dados/belem_data/
